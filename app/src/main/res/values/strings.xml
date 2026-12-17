@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Кубик Судьбы</string>
+    <string name="roll">Бросить кубик</string>
+    <string name="bill_amount">Сумма по счёту</string>
+    <string name="how_was_the_service">Процент чаевых</string>
+    <string name="round_up_tip">Округлить чаевые вверх?</string>
+    <string name="tip_amount">Чаевые: %s</string>
+</resources>
