@@ -1,0 +1,119 @@
+<resources>
+    <string name="app_name">Lab6</string>
+    <string name="app_name_affirmations">Affirmations</string>
+    <string name="app_name_courses">Courses</string>
+    <string name="app_name_woof">Woof</string>
+    <string name="app_name_superheroes">Superheroes</string>
+    <string name="app_name_30days">30 Days</string>
+
+    <!-- Affirmations -->
+    <string name="affirmation1">I am strong.</string>
+    <string name="affirmation2">I believe in myself.</string>
+    <string name="affirmation3">Each day is a new opportunity to grow and be a better version of myself.</string>
+    <string name="affirmation4">Every challenge in my life is an opportunity to learn from.</string>
+    <string name="affirmation5">I have so much to be grateful for.</string>
+    <string name="affirmation6">Good things are always coming into my life.</string>
+    <string name="affirmation7">New opportunities await me at every turn.</string>
+    <string name="affirmation8">I have the courage to follow my heart.</string>
+    <string name="affirmation9">Things will unfold at precisely the right time.</string>
+    <string name="affirmation10">I will be present in all the moments that this day brings.</string>
+
+    <string name="courses_count">%d courses</string>
+
+    <!-- Courses topics -->
+    <string name="architecture">Architecture</string>
+    <string name="automotive">Automotive</string>
+    <string name="biology">Biology</string>
+    <string name="crafts">Crafts</string>
+    <string name="business">Business</string>
+    <string name="culinary">Culinary</string>
+    <string name="design">Design</string>
+    <string name="ecology">Ecology</string>
+    <string name="engineering">Engineering</string>
+    <string name="fashion">Fashion</string>
+    <string name="finance">Finance</string>
+    <string name="film">Film</string>
+    <string name="gaming">Gaming</string>
+    <string name="geology">Geology</string>
+    <string name="drawing">Drawing</string>
+    <string name="history">History</string>
+    <string name="journalism">Journalism</string>
+    <string name="law">Law</string>
+    <string name="lifestyle">Lifestyle</string>
+    <string name="music">Music</string>
+    <string name="painting">Painting</string>
+    <string name="photography">Photography</string>
+    <string name="physics">Physics</string>
+    <string name="tech">Tech</string>
+
+    <!-- Woof -->
+    <string name="dog_name_1">Koda</string>
+    <string name="dog_name_2">Lola</string>
+    <string name="dog_name_3">Frankie</string>
+    <string name="dog_name_4">Nox</string>
+    <string name="dog_name_5">Faye</string>
+    <string name="dog_name_6">Bella</string>
+    <string name="dog_name_7">Moana</string>
+    <string name="dog_name_8">Tzeitel</string>
+    <string name="dog_name_9">Leroy</string>
+    <string name="dog_description_1">Eating treats on the terrace</string>
+    <string name="dog_description_2">Barking at Daddy</string>
+    <string name="dog_description_3">Stealing socks</string>
+    <string name="dog_description_4">Meeting new animals</string>
+    <string name="dog_description_5">Digging in the garden</string>
+    <string name="dog_description_6">Chasing sea foam</string>
+    <string name="dog_description_7">Bothering her paw-rents</string>
+    <string name="dog_description_8">Sunbathing</string>
+    <string name="dog_description_9">Sleeping in dangerous places</string>
+    <string name="about">About:</string>
+    <string name="years_old">%d years old</string>
+    <string name="expand_button_content_description">See more or less information about a dog.</string>
+
+    <!-- Superheroes -->
+    <string name="hero1">Nick the Night and Day</string>
+    <string name="description1">The Jetpack Hero</string>
+    <string name="hero2">Reality Protector</string>
+    <string name="description2">Understands the absolute truth</string>
+    <string name="hero3">Andre the Giant</string>
+    <string name="description3">Mimics the light and night to blend in</string>
+    <string name="hero4">Benjamin the Brave</string>
+    <string name="description4">Harnesses the power of canary to develop bravely</string>
+    <string name="hero5">Magnificent Maru</string>
+    <string name="description5">Effortlessly glides in to save the day</string>
+    <string name="hero6">Dynamic Yasmine</string>
+    <string name="description6">Ability to shift to any form and energize</string>
+
+    <!-- 30 Days of Compose -->
+    <string name="thirty_days_title">30 Days of Compose</string>
+    <string name="day_label">Day %d</string>
+    <string name="tip1">Use remember to keep state across recompositions.</string>
+    <string name="tip2">Use rememberSaveable to survive configuration changes.</string>
+    <string name="tip3">Hoist state to make composables reusable and testable.</string>
+    <string name="tip4">Keep composables small and focused on one job.</string>
+    <string name="tip5">Use LazyColumn for long lists instead of Column.</string>
+    <string name="tip6">Give every LazyColumn item a stable key.</string>
+    <string name="tip7">Use Modifier as the first optional parameter in composables.</string>
+    <string name="tip8">Prefer MaterialTheme.colorScheme over hardcoded colors.</string>
+    <string name="tip9">Use MaterialTheme.typography for consistent text styles.</string>
+    <string name="tip10">Use MaterialTheme.shapes for consistent corner radii.</string>
+    <string name="tip11">Use stringResource instead of hardcoded text for localization.</string>
+    <string name="tip12">Use dimensionResource for spacing and sizes.</string>
+    <string name="tip13">Provide contentDescription for meaningful images.</string>
+    <string name="tip14">Set contentDescription to null for purely decorative images.</string>
+    <string name="tip15">Preview composables in both light and dark themes.</string>
+    <string name="tip16">Use Arrangement and Alignment instead of manual offsets.</string>
+    <string name="tip17">Use Spacer or Arrangement.spacedBy for spacing.</string>
+    <string name="tip18">Use Card and Surface for elevation and shape.</string>
+    <string name="tip19">Use IconButton for accessible icon-only actions.</string>
+    <string name="tip20">Keep state close to where it is used.</string>
+    <string name="tip21">Use derivedStateOf for expensive derived state.</string>
+    <string name="tip22">Use key() to reset state when an item changes.</string>
+    <string name="tip23">Use animateContentSize for smooth layout changes.</string>
+    <string name="tip24">Use spring() to tune animation damping and stiffness.</string>
+    <string name="tip25">Use Scaffold for top bars, bottom bars and insets.</string>
+    <string name="tip26">Handle system bars insets with systemBarsPadding.</string>
+    <string name="tip27">Keep data classes immutable with val properties.</string>
+    <string name="tip28">Use enums or sealed classes for a fixed set of options.</string>
+    <string name="tip29">Write unit tests for business logic and UI tests for flows.</string>
+    <string name="tip30">Read the Compose API reference and experiment in previews.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylised list/grid icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,34h8v8h-8zM30,50h8v8h-8zM30,66h8v8h-8z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,35h34a2,2 0 0 1 0,4h-34a2,2 0 0 1 0,-4zM44,51h34a2,2 0 0 1 0,4h-34a2,2 0 0 1 0,-4zM44,67h34a2,2 0 0 1 0,4h-34a2,2 0 0 1 0,-4z" />
+</vector>
